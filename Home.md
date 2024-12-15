@@ -24,7 +24,7 @@ You're ready to mod!
 - [Props]()
 
 **Test/Export:**
-- [Conflicts]()
+- [Conflicts](https://github.com/ObaniGemini/PropFightDevTools/wiki/Conflicts)
 - [Export your mods]()
 - [Test your mods]()
 - [Publish your mods]()
