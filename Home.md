@@ -15,15 +15,15 @@ You're ready to mod!
 
 ## Wiki sections
 
-**Mods:**
+**Test/Export:**
+- [Conflicts](https://github.com/ObaniGemini/PropFightDevTools/wiki/Conflicts)
+- [Debugging](https://github.com/ObaniGemini/PropFightDevTools/wiki/Debugging)
+- [Test/Export/Publish](https://github.com/ObaniGemini/PropFightDevTools/wiki/Test-Export-Publish)
+
+**Modding explained:**
 - [Backgrounds]()
 - [Events]()
 - [Killscreens]()
 - [Levels]()
 - [Powerups]()
 - [Props]()
-
-**Test/Export:**
-- [Conflicts](https://github.com/ObaniGemini/PropFightDevTools/wiki/Conflicts)
-- [Debugging](https://github.com/ObaniGemini/PropFightDevTools/wiki/Debugging)
-- [Test/Export/Publish](https://github.com/ObaniGemini/PropFightDevTools/wiki/Test-Export-Publish)
