@@ -7,9 +7,9 @@
 ### [Test/Export/Publish](https://github.com/ObaniGemini/PropFightDevTools/wiki/Test-Export-Publish)
 
 # Modding explained
-### [Backgrounds]()
-### [Events]()
-### [Killscreens]()
-### [Levels]()
-### [Powerups]()
-### [Props]()
+### [Backgrounds](https://github.com/ObaniGemini/PropFightDevTools/wiki/Backgrounds)
+### [Events](https://github.com/ObaniGemini/PropFightDevTools/wiki/Events)
+### [Killscreens](https://github.com/ObaniGemini/PropFightDevTools/wiki/Killscreens)
+### [Levels](https://github.com/ObaniGemini/PropFightDevTools/wiki/Levels)
+### [Powerups](https://github.com/ObaniGemini/PropFightDevTools/wiki/Powerups)
+### [Props](https://github.com/ObaniGemini/PropFightDevTools/wiki/Props)
