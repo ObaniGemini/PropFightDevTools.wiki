@@ -1,4 +1,4 @@
-Welcome to the wiki for PropFightDevTools.
+Welcome to the wiki for **PropFightDevTools**.
 
 In this wiki, we'll try to explain as clearly as possible how to make, export and publish mods for PropFight.
 
@@ -25,6 +25,5 @@ You're ready to mod!
 
 **Test/Export:**
 - [Conflicts](https://github.com/ObaniGemini/PropFightDevTools/wiki/Conflicts)
-- [Export your mods]()
-- [Test your mods]()
-- [Publish your mods]()
+- [Debugging](https://github.com/ObaniGemini/PropFightDevTools/wiki/Debugging)
+- [Test/Export/Publish](https://github.com/ObaniGemini/PropFightDevTools/wiki/Test-Export-Publish)
