@@ -16,7 +16,7 @@ The **PowerupEffect** should be **in a subfolder** of `res://Powerups/`
 |			  | **PowerupEffect**			     |
 | Must create new script  | **Yes**				     |
 | Node type               | **Node2D**				     |
-| Example                 | [link]()				     |
+| Example                 | [link](https://github.com/ObaniGemini/PropFightDevTools/tree/main/examples/Powerups) |
 
 
 ## PowerupPickup
