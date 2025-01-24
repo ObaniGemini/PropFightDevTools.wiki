@@ -11,7 +11,7 @@ It can define what props are allowed/excluded from playing on it to avoid having
 | Class name		 | **Level**	 		   |
 | Must create new script | **No**                          |
 | Node type              | **Node2D**                      |
-| Example                | [link]()                        |
+| Example                | [link](https://github.com/ObaniGemini/PropFightDevTools/tree/main/examples/Levels) |
 
 ### Level vars
 
