@@ -9,7 +9,7 @@ The killscreen is a mod that is spawned after a certain time when the round last
 | Class name		      | **Killscreen**			     |
 | Must create new script      | **Probably**                         |
 | Node type                   | **Node2D**                           |
-| Example                     | [link]()                             |
+| Example                     | [link](https://github.com/ObaniGemini/PropFightDevTools/tree/main/examples/Killscreens) |
 
 ### Killscreen funcs
 
