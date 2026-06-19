@@ -22,3 +22,16 @@ Then, instead of clicking on ***Export project***, you will need to click ***Exp
 
 
 # Publish your mods
+
+To publish your mods, launch your game from Steam after adding `-- addon-creator` to the launch parameters. If you already have launch parameters starting with `-- ` (the space is very important), just add `addon-creator` after them.
+
+The rest should be pretty simple to understand, but here are some details:
+
+
+
+**The addon's logo** should be of ratio *1:1* (for example: 512x512, 24x24, 100x100)
+
+Everytime you update your addon with additional previews, they are added to the addon's workshop page. If you update sevral times with the same additional previews, you will have duplicate previews (you can delete them from your addon's workshop page).
+
+The **Delete** button will only delete the addon locally. To avoid errors, addons are stored locally. If you really want to delete your addon, delete it from the **addon's workshop page**, then delete it locally. This way you can test pushing your addon to the workshop and keep it locally if you want to delete it from the workshop.
+
